@@ -1,0 +1,11 @@
+# Compiled class files
+bin/
+
+# Eclipse settings
+.settings/
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
